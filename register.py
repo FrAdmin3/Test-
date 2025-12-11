@@ -1,3 +1,3 @@
 def register():
     print("register")
-    print("register")
+    print("se deconnecter")
